@@ -1,0 +1,10 @@
+
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="autopickup"
+version="1.0.0"
+displayName="Auto Pickup"
+description="Automatically puts mined blocks into your inventory."
